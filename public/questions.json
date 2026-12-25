@@ -1,0 +1,296 @@
+[
+    {
+        "id": 1,
+        "title": "",
+        "content": "Czy kiedykolwiek podobały ci się dwie osoby z jednego grona znajomych?",
+        "spice": 0
+    },
+    {
+        "id": 2,
+        "title": "",
+        "content": "Czy kiedykolwiek flirtowałeś z kimś dla zabawy?",
+        "spice": 0
+    },
+    {
+        "id": 3,
+        "title": "",
+        "content": "Jaka jest najbardziej kompromitująca rzecz, która zrobiła z miłości?",
+        "spice": 0
+    },
+    {
+        "id": 4,
+        "title": "",
+        "content": "Kto z obecnych ma najbardziej atrakcyjny wygląd?",
+        "spice": 0
+    },
+    {
+        "id": 5,
+        "title": "",
+        "content": "Kto z obecnych najgorzej radzi sobie z utrzymywaniem tajemnic?",
+        "spice": 0
+    },
+    {
+        "id": 6,
+        "title": "",
+        "content": "Jaka jest twoja najbardziej kompromitująca sytuacja ze szkoły/pracy?",
+        "spice": 0
+    },
+    {
+        "id": 7,
+        "title": "",
+        "content": "Gdybyś musiał/a zamienić się życiem z jedną osobą z tej grupy, kogo byś wybrał/a i kogo zdecydowanie nie?",
+        "spice": 0
+    },
+    {
+        "id": 8,
+        "title": "",
+        "content": "Jaka jest jedna rzecz, którą wszyscy o tobie myślą, ale jest kompletnie nieprawdziwa?",
+        "spice": 0
+    },
+    {
+        "id": 9,
+        "title": "",
+        "content": "Kto z obecnych byłby najgorszym szefem firmy?",
+        "spice": 0
+    },
+    {
+        "id": 10,
+        "title": "",
+        "content": "Co najbardziej cię irytuje w jednej z osób siedzących tutaj?",
+        "spice": 0
+    },
+    {
+        "id": 11,
+        "title": "",
+        "content": "Kto z obecnych zrobił na tobie najgorsze pierwsze wrażenie?",
+        "spice": 0
+    },
+    {
+        "id": 12,
+        "title": "",
+        "content": "Kogo z tej grupy nie wybrałbyś na współlokatora i dlaczego?",
+        "spice": 0
+    },
+    {
+        "id": 13,
+        "title": "",
+        "content": "Jaka jest najgorsza plotka na swój temat, którą usłyszałeś?",
+        "spice": 0
+    },
+    {
+        "id": 14,
+        "title": "",
+        "content": "Kto z obecnych najczęściej gada głupoty, ale jest o tym przekonany?",
+        "spice": 0
+    },
+    {
+        "id": 15,
+        "title": "",
+        "content": "Jaki jest twój najbardziej irracjonalny strach?",
+        "spice": 0
+    },
+    {
+        "id": 16,
+        "title": "",
+        "content": "Jakie miejsce byłoby twoim wymarzonym miejscem na intymną przygodę?",
+        "spice": 0
+    },
+    {
+        "id": 17,
+        "title": "",
+        "content": "Jaka jest twoja największa słabość, jeśli chodzi o flirt?",
+        "spice": 0
+    },
+    {
+        "id": 18,
+        "title": "",
+        "content": "Jaka jest twoja najbardziej nietypowa fantazja seksualna?",
+        "spice": 0
+    },
+    {
+        "id": 19,
+        "title": "",
+        "content": "Czy kiedykolwiek wysyłałeś komuś nagie zdjęcie?",
+        "spice": 0
+    },
+    {
+        "id": 20,
+        "title": "",
+        "content": "Wolisz dominować czy oddawać kontrolę?",
+        "spice": 0
+    },
+    {
+        "id": 21,
+        "title": "",
+        "content": "Kto z obecnych dałby się najłatwiej zmanipulować?",
+        "spice": 0
+    },
+    {
+        "id": 22,
+        "title": "",
+        "content": "Kto z obecnych najbardziej cię irytuje aktualnie swoim zachowaniem?",
+        "spice": 0
+    },
+    {
+        "id": 23,
+        "title": "",
+        "content": "Czy kiedykolwiek miałeś dwie osoby na oku w tym samym czasie?",
+        "spice": 0
+    },
+    {
+        "id": 24,
+        "title": "",
+        "content": "Kto z tej grupy ma największe ego?",
+        "spice": 0
+    },
+    {
+        "id": 25,
+        "title": "",
+        "content": "Kto z obecnych byłby najgorszym partnerem w związku, lub nim jest?",
+        "spice": 0
+    },
+    {
+        "id": 26,
+        "title": "",
+        "content": "Kto z obecnych ma najprawdopodobniej najwięcej tajemnic?",
+        "spice": 0
+    },
+    {
+        "id": 27,
+        "title": "",
+        "content": "Jaka jest najgorsza rzecz, którą zrobiłeś pod wpływem emocji?",
+        "spice": 0
+    },
+    {
+        "id": 28,
+        "title": "",
+        "content": "Czy kiedykolwiek miałeś ochotę pocałować kogoś kto był w związku?",
+        "spice": 0
+    },
+    {
+        "id": 29,
+        "title": "",
+        "content": "Co uważasz o utrzymywaniu kontaktu z ex?",
+        "spice": 0
+    },
+    {
+        "id": 30,
+        "title": "",
+        "content": "Kto z obecnych tworzy najbardziej atrakcyjną parę?",
+        "spice": 0
+    },
+    {
+        "id": 31,
+        "title": "",
+        "content": "Czy kiedykolwiek żałowałeś/aś pocałunku?",
+        "spice": 0
+    },
+    {
+        "id": 32,
+        "title": "",
+        "content": "Czy wróciłbyś/aś do byłego/byłej?",
+        "spice": 0
+    },
+    {
+        "id": 33,
+        "title": "",
+        "content": "Kto z obecnych najbardziej się zmienił?",
+        "spice": 0
+    },
+    {
+        "id": 34,
+        "title": "",
+        "content": "Jak myślisz, kto z grupy najszybciej byłby w stanie zdradzić swojego partnera/partnerkę?",
+        "spice": 0
+    },
+    {
+        "id": 35,
+        "title": "",
+        "content": "Kto ma największe predyspozycje na stalkera?",
+        "spice": 0
+    },
+    {
+        "id": 36,
+        "title": "",
+        "content": "Kto z tej grupy najszybciej trafiłby do więzienia i dlaczego?",
+        "spice": 0
+    },
+    {
+        "id": 37,
+        "title": "",
+        "content": "Kto z obecnych najprędzej wysłałby po pijaku wiadomość do ex?",
+        "spice": 0
+    },
+    {
+        "id": 38,
+        "title": "",
+        "content": "Kto jest najbardziej nieznośny jak jest pijany?",
+        "spice": 0
+    },
+    {
+        "id": 39,
+        "title": "",
+        "content": "Czy kiedykolwiek trzymałeś kogoś jako opcję zapasową?",
+        "spice": 0
+    },
+    {
+        "id": 40,
+        "title": "",
+        "content": "Czy kiedykolwiek byłeś z kimś tylko temu bo bałeś się samotności?",
+        "spice": 0
+    },
+    {
+        "id": 41,
+        "title": "",
+        "content": "Czy kiedykolwiek życzyłeś komuś porażki?",
+        "spice": 0
+    },
+    {
+        "id": 42,
+        "title": "",
+        "content": "Kogo z obecnych nie chciałbyś spotkać za 10 lat?",
+        "spice": 0
+    },
+    {
+        "id": 43,
+        "title": "",
+        "content": "Z iloma osobami spałeś/aś?",
+        "spice": 0
+    },
+    {
+        "id": 44,
+        "title": "",
+        "content": "Czy kiedykolwiek robiłeś coś freaky w ryzykownym miejscu?",
+        "spice": 0
+    },
+    {
+        "id": 45,
+        "title": "",
+        "content": "Kto z obecnych byłby twoim typem na jedną noc?",
+        "spice": 0
+    },
+    {
+        "id": 46,
+        "title": "",
+        "content": "Co myślisz o zdradzie?",
+        "spice": 0
+    },
+    {
+        "id": 47,
+        "title": "",
+        "content": "Co myślisz o oglądaniu pornografii w związku?",
+        "spice": 0
+    },
+    {
+        "id": 48,
+        "title": "",
+        "content": "Uważasz, że byłbyś dobrym kochankiem?",
+        "spice": 0
+    },
+    {
+        "id": 49,
+        "title": "",
+        "content": "Kogo uznałbyś za najbardziej freaky osobę?",
+        "spice": 0
+    }
+]
